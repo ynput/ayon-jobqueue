@@ -1,5 +1,5 @@
-from ayon_server.addons import BaseServerAddon
+from .addon import JobQueueAddon
 
-
-class JobQueueAddon(BaseServerAddon):
-    pass
+__all__ = (
+    "JobQueueAddon",
+)
